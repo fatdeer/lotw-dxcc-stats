@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-label="DXCC Confirmed Entities Growth - BD4VOJ" style="background:#fff;font-family:Arial,sans-serif">
+  <rect width="900" height="440" fill="white"/>
+  <text x="450" y="25" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">DXCC Confirmed Entities Growth - BD4VOJ</text>
+  <line x1="60" y1="380" x2="780" y2="380" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="52" y="384" text-anchor="end" font-size="11" fill="#666">0</text>
+  <line x1="60" y1="325" x2="780" y2="325" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="52" y="329" text-anchor="end" font-size="11" fill="#666">50</text>
+  <line x1="60" y1="270" x2="780" y2="270" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="52" y="274" text-anchor="end" font-size="11" fill="#666">100</text>
+  <line x1="60" y1="215" x2="780" y2="215" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="52" y="219" text-anchor="end" font-size="11" fill="#666">150</text>
+  <line x1="60" y1="160" x2="780" y2="160" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="52" y="164" text-anchor="end" font-size="11" fill="#666">200</text>
+  <line x1="60" y1="105" x2="780" y2="105" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="52" y="109" text-anchor="end" font-size="11" fill="#666">250</text>
+  <line x1="60" y1="50" x2="780" y2="50" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="52" y="54" text-anchor="end" font-size="11" fill="#666">300</text>
+  <line x1="60" y1="380" x2="780" y2="380" stroke="#999" stroke-width="1"/>
+  <line x1="122.6086956521739" y1="380" x2="122.6086956521739" y2="385" stroke="#999" stroke-width="1"/>
+  <text x="122.6086956521739" y="400" text-anchor="middle" font-size="10" fill="#666">2023-06</text>
+  <line x1="216.52173913043478" y1="380" x2="216.52173913043478" y2="385" stroke="#999" stroke-width="1"/>
+  <text x="216.52173913043478" y="400" text-anchor="middle" font-size="10" fill="#666">2023-12</text>
+  <line x1="310.4347826086956" y1="380" x2="310.4347826086956" y2="385" stroke="#999" stroke-width="1"/>
+  <text x="310.4347826086956" y="400" text-anchor="middle" font-size="10" fill="#666">2024-06</text>
+  <line x1="404.3478260869565" y1="380" x2="404.3478260869565" y2="385" stroke="#999" stroke-width="1"/>
+  <text x="404.3478260869565" y="400" text-anchor="middle" font-size="10" fill="#666">2024-12</text>
+  <line x1="498.2608695652174" y1="380" x2="498.2608695652174" y2="385" stroke="#999" stroke-width="1"/>
+  <text x="498.2608695652174" y="400" text-anchor="middle" font-size="10" fill="#666">2025-06</text>
+  <line x1="592.1739130434783" y1="380" x2="592.1739130434783" y2="385" stroke="#999" stroke-width="1"/>
+  <text x="592.1739130434783" y="400" text-anchor="middle" font-size="10" fill="#666">2025-12</text>
+  <line x1="686.0869565217391" y1="380" x2="686.0869565217391" y2="385" stroke="#999" stroke-width="1"/>
+  <text x="686.0869565217391" y="400" text-anchor="middle" font-size="10" fill="#666">2026-06</text>
+  <line x1="780" y1="380" x2="780" y2="385" stroke="#999" stroke-width="1"/>
+  <text x="780" y="400" text-anchor="middle" font-size="10" fill="#666">2026-12</text>
+  <line x1="60" y1="50" x2="60" y2="380" stroke="#999" stroke-width="1"/>
+  <path d="M 60.0 366.8 C 65.2 352.5, 70.4 339.7, 75.7 329.4 C 80.9 319.1, 86.1 308.2, 91.3 303.0 C 96.5 297.8, 101.7 296.4, 107.0 292.0 C 112.2 287.6, 117.4 280.4, 122.6 275.5 C 127.8 270.6, 133.0 264.9, 138.3 262.3 C 143.5 259.7, 148.7 256.8, 153.9 256.8 C 159.1 256.8, 164.3 256.8, 169.6 256.8 C 174.8 256.8, 180.0 254.4, 185.2 252.4 C 190.4 250.4, 195.7 246.7, 200.9 243.6 C 206.1 240.5, 211.3 236.3, 216.5 233.7 C 221.7 231.1, 227.0 228.9, 232.2 227.1 C 237.4 225.3, 242.6 224.5, 247.8 222.7 C 253.0 220.9, 258.3 217.2, 263.5 216.1 C 268.7 215.0, 273.9 214.8, 279.1 213.9 C 284.3 213.0, 289.6 210.6, 294.8 210.6 C 300.0 210.6, 305.2 210.6, 310.4 210.6 C 315.7 210.6, 320.9 208.2, 326.1 207.3 C 331.3 206.4, 336.5 205.1, 341.7 205.1 C 347.0 205.1, 352.2 205.1, 357.4 205.1 C 362.6 205.1, 367.8 203.4, 373.0 201.8 C 378.3 200.1, 383.5 192.6, 388.7 191.9 C 393.9 191.2, 399.1 191.3, 404.3 190.8 C 409.6 190.2, 414.8 188.4, 420.0 187.5 C 425.2 186.6, 430.4 186.4, 435.7 185.3 C 440.9 184.2, 446.1 178.7, 451.3 177.6 C 456.5 176.5, 461.7 176.5, 467.0 175.4 C 472.2 174.3, 477.4 167.7, 482.6 167.7 C 487.8 167.7, 493.0 167.7, 498.3 167.7 C 503.5 167.7, 508.7 165.0, 513.9 164.4 C 519.1 163.8, 524.3 163.3, 529.6 163.3 C 534.8 163.3, 540.0 163.3, 545.2 163.3 C 550.4 163.3, 555.7 162.8, 560.9 162.2 C 566.1 161.6, 571.3 159.8, 576.5 158.9 C 581.7 158.0, 587.0 156.7, 592.2 156.7 C 597.4 156.7, 602.6 156.7, 607.8 156.7 C 613.0 156.7, 618.3 156.7, 623.5 156.7 C 628.7 156.7, 633.9 155.0, 639.1 154.5 C 644.3 154.0, 649.6 153.9, 654.8 153.4 C 660.0 152.8, 665.2 150.1, 670.4 150.1 C 675.7 150.1, 680.9 150.1, 686.1 150.1 C 691.3 150.1, 696.5 150.1, 701.7 150.1 C 707.0 150.1, 712.2 148.4, 717.4 147.9 C 722.6 147.4, 727.8 146.8, 733.0 146.8 C 738.3 146.8, 743.5 146.8, 748.7 146.8 C 753.9 146.8, 759.1 144.6, 764.3 144.6 C 769.6 144.6, 774.8 144.6, 780.0 144.6" fill="none" stroke="#3b82f6" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 60.0 378.9 C 65.2 378.9, 70.4 378.9, 75.7 378.9 C 80.9 378.9, 86.1 378.9, 91.3 378.9 C 96.5 378.9, 101.7 378.9, 107.0 378.9 C 112.2 378.9, 117.4 378.9, 122.6 378.9 C 127.8 378.9, 133.0 378.9, 138.3 378.9 C 143.5 378.9, 148.7 378.9, 153.9 378.9 C 159.1 378.9, 164.3 378.9, 169.6 378.9 C 174.8 378.9, 180.0 378.9, 185.2 378.9 C 190.4 378.9, 195.7 378.9, 200.9 378.9 C 206.1 378.9, 211.3 378.9, 216.5 378.9 C 221.7 378.9, 227.0 378.9, 232.2 378.9 C 237.4 378.9, 242.6 378.9, 247.8 378.9 C 253.0 378.9, 258.3 377.4, 263.5 376.7 C 268.7 376.0, 273.9 374.5, 279.1 374.5 C 284.3 374.5, 289.6 374.5, 294.8 374.5 C 300.0 374.5, 305.2 374.5, 310.4 374.5 C 315.7 374.5, 320.9 374.5, 326.1 374.5 C 331.3 374.5, 336.5 374.5, 341.7 374.5 C 347.0 374.5, 352.2 374.5, 357.4 374.5 C 362.6 374.5, 367.8 370.3, 373.0 367.9 C 378.3 365.5, 383.5 362.6, 388.7 360.2 C 393.9 357.8, 399.1 354.7, 404.3 353.6 C 409.6 352.5, 414.8 351.9, 420.0 351.4 C 425.2 350.9, 430.4 350.3, 435.7 350.3 C 440.9 350.3, 446.1 350.3, 451.3 350.3 C 456.5 350.3, 461.7 350.3, 467.0 350.3 C 472.2 350.3, 477.4 349.6, 482.6 349.2 C 487.8 348.8, 493.0 348.1, 498.3 348.1 C 503.5 348.1, 508.7 348.1, 513.9 348.1 C 519.1 348.1, 524.3 348.1, 529.6 348.1 C 534.8 348.1, 540.0 348.1, 545.2 348.1 C 550.4 348.1, 555.7 340.4, 560.9 337.1 C 566.1 333.8, 571.3 329.9, 576.5 328.3 C 581.7 326.7, 587.0 325.0, 592.2 325.0 C 597.4 325.0, 602.6 325.0, 607.8 325.0 C 613.0 325.0, 618.3 323.9, 623.5 323.9 C 628.7 323.9, 633.9 323.9, 639.1 323.9 C 644.3 323.9, 649.6 321.7, 654.8 321.7 C 660.0 321.7, 665.2 321.7, 670.4 321.7 C 675.7 321.7, 680.9 320.6, 686.1 320.6 C 691.3 320.6, 696.5 320.6, 701.7 320.6 C 707.0 320.6, 712.2 320.6, 717.4 320.6 C 722.6 320.6, 727.8 320.6, 733.0 320.6 C 738.3 320.6, 743.5 314.0, 748.7 312.9 C 753.9 311.8, 759.1 311.2, 764.3 310.7 C 769.6 310.2, 774.8 309.8, 780.0 309.6" fill="none" stroke="#22c55e" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 60.0 380.0 C 65.2 380.0, 70.4 380.0, 75.7 380.0 C 80.9 380.0, 86.1 380.0, 91.3 380.0 C 96.5 380.0, 101.7 380.0, 107.0 380.0 C 112.2 380.0, 117.4 380.0, 122.6 380.0 C 127.8 380.0, 133.0 380.0, 138.3 380.0 C 143.5 380.0, 148.7 380.0, 153.9 380.0 C 159.1 380.0, 164.3 380.0, 169.6 380.0 C 174.8 380.0, 180.0 380.0, 185.2 380.0 C 190.4 380.0, 195.7 380.0, 200.9 380.0 C 206.1 380.0, 211.3 378.9, 216.5 378.9 C 221.7 378.9, 227.0 378.9, 232.2 378.9 C 237.4 378.9, 242.6 378.9, 247.8 378.9 C 253.0 378.9, 258.3 378.9, 263.5 378.9 C 268.7 378.9, 273.9 378.9, 279.1 378.9 C 284.3 378.9, 289.6 378.9, 294.8 378.9 C 300.0 378.9, 305.2 378.9, 310.4 378.9 C 315.7 378.9, 320.9 378.9, 326.1 378.9 C 331.3 378.9, 336.5 378.9, 341.7 378.9 C 347.0 378.9, 352.2 378.9, 357.4 378.9 C 362.6 378.9, 367.8 378.0, 373.0 376.7 C 378.3 375.4, 383.5 360.5, 388.7 354.7 C 393.9 348.9, 399.1 340.4, 404.3 340.4 C 409.6 340.4, 414.8 340.4, 420.0 340.4 C 425.2 340.4, 430.4 339.3, 435.7 339.3 C 440.9 339.3, 446.1 339.3, 451.3 339.3 C 456.5 339.3, 461.7 339.3, 467.0 339.3 C 472.2 339.3, 477.4 333.8, 482.6 332.7 C 487.8 331.6, 493.0 330.5, 498.3 330.5 C 503.5 330.5, 508.7 330.5, 513.9 330.5 C 519.1 330.5, 524.3 330.5, 529.6 330.5 C 534.8 330.5, 540.0 330.5, 545.2 330.5 C 550.4 330.5, 555.7 330.5, 560.9 330.5 C 566.1 330.5, 571.3 330.5, 576.5 330.5 C 581.7 330.5, 587.0 309.8, 592.2 308.5 C 597.4 307.2, 602.6 306.3, 607.8 306.3 C 613.0 306.3, 618.3 306.3, 623.5 306.3 C 628.7 306.3, 633.9 306.3, 639.1 306.3 C 644.3 306.3, 649.6 305.2, 654.8 305.2 C 660.0 305.2, 665.2 305.2, 670.4 305.2 C 675.7 305.2, 680.9 300.8, 686.1 300.8 C 691.3 300.8, 696.5 300.8, 701.7 300.8 C 707.0 300.8, 712.2 300.8, 717.4 300.8 C 722.6 300.8, 727.8 300.8, 733.0 300.8 C 738.3 300.8, 743.5 300.3, 748.7 299.7 C 753.9 299.1, 759.1 295.9, 764.3 293.1 C 769.6 290.4, 774.8 286.5, 780.0 282.1" fill="none" stroke="#f97316" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 60.0 367.9 C 65.2 353.6, 70.4 340.8, 75.7 330.5 C 80.9 320.2, 86.1 309.3, 91.3 304.1 C 96.5 298.9, 101.7 297.5, 107.0 293.1 C 112.2 288.7, 117.4 281.5, 122.6 276.6 C 127.8 271.7, 133.0 266.0, 138.3 263.4 C 143.5 260.8, 148.7 257.9, 153.9 257.9 C 159.1 257.9, 164.3 257.9, 169.6 257.9 C 174.8 257.9, 180.0 255.5, 185.2 253.5 C 190.4 251.5, 195.7 247.8, 200.9 244.7 C 206.1 241.6, 211.3 237.4, 216.5 234.8 C 221.7 232.2, 227.0 230.0, 232.2 228.2 C 237.4 226.4, 242.6 225.6, 247.8 223.8 C 253.0 222.0, 258.3 218.3, 263.5 217.2 C 268.7 216.1, 273.9 215.9, 279.1 215.0 C 284.3 214.1, 289.6 211.7, 294.8 211.7 C 300.0 211.7, 305.2 211.7, 310.4 211.7 C 315.7 211.7, 320.9 208.3, 326.1 207.3 C 331.3 206.3, 336.5 205.1, 341.7 205.1 C 347.0 205.1, 352.2 205.1, 357.4 205.1 C 362.6 205.1, 367.8 203.4, 373.0 201.8 C 378.3 200.1, 383.5 192.6, 388.7 191.9 C 393.9 191.2, 399.1 191.3, 404.3 190.8 C 409.6 190.2, 414.8 188.4, 420.0 187.5 C 425.2 186.6, 430.4 186.4, 435.7 185.3 C 440.9 184.2, 446.1 178.7, 451.3 177.6 C 456.5 176.5, 461.7 176.5, 467.0 175.4 C 472.2 174.3, 477.4 167.7, 482.6 167.7 C 487.8 167.7, 493.0 167.7, 498.3 167.7 C 503.5 167.7, 508.7 165.0, 513.9 164.4 C 519.1 163.8, 524.3 163.3, 529.6 163.3 C 534.8 163.3, 540.0 163.3, 545.2 163.3 C 550.4 163.3, 555.7 162.8, 560.9 162.2 C 566.1 161.6, 571.3 159.8, 576.5 158.9 C 581.7 158.0, 587.0 156.7, 592.2 156.7 C 597.4 156.7, 602.6 156.7, 607.8 156.7 C 613.0 156.7, 618.3 156.7, 623.5 156.7 C 628.7 156.7, 633.9 155.0, 639.1 154.5 C 644.3 154.0, 649.6 153.9, 654.8 153.4 C 660.0 152.8, 665.2 150.1, 670.4 150.1 C 675.7 150.1, 680.9 150.1, 686.1 150.1 C 691.3 150.1, 696.5 150.1, 701.7 150.1 C 707.0 150.1, 712.2 148.4, 717.4 147.9 C 722.6 147.4, 727.8 146.8, 733.0 146.8 C 738.3 146.8, 743.5 146.8, 748.7 146.8 C 753.9 146.8, 759.1 145.7, 764.3 145.7 C 769.6 145.7, 774.8 145.7, 780.0 145.7" fill="none" stroke="#a855f7" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="122.6" y1="275.5" x2="122.6" y2="263.5" stroke="#3b82f6" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="122.6" cy="275.5" r="3" fill="white" stroke="#3b82f6" stroke-width="2"><title>2023-06 · Mixed: 95</title></circle>
+  <text x="122.6" y="267.5" text-anchor="middle" font-size="10" font-weight="600" fill="#3b82f6" stroke="white" stroke-width="3" paint-order="stroke">95</text>
+  <line x1="122.6" y1="276.6" x2="122.6" y2="280.6" stroke="#a855f7" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="122.6" cy="276.6" r="3" fill="white" stroke="#a855f7" stroke-width="2"><title>2023-06 · Digital: 94</title></circle>
+  <text x="122.6" y="284.6" text-anchor="middle" font-size="10" font-weight="600" fill="#a855f7" stroke="white" stroke-width="3" paint-order="stroke">94</text>
+  <line x1="122.6" y1="378.9" x2="122.6" y2="365.9" stroke="#22c55e" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="122.6" cy="378.9" r="3" fill="white" stroke="#22c55e" stroke-width="2"><title>2023-06 · Phone: 1</title></circle>
+  <text x="122.6" y="369.9" text-anchor="middle" font-size="10" font-weight="600" fill="#22c55e" stroke="white" stroke-width="3" paint-order="stroke">1</text>
+  <line x1="216.5" y1="233.7" x2="216.5" y2="221.7" stroke="#3b82f6" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="216.5" cy="233.7" r="3" fill="white" stroke="#3b82f6" stroke-width="2"><title>2023-12 · Mixed: 133</title></circle>
+  <text x="216.5" y="225.7" text-anchor="middle" font-size="10" font-weight="600" fill="#3b82f6" stroke="white" stroke-width="3" paint-order="stroke">133</text>
+  <line x1="216.5" y1="234.8" x2="216.5" y2="238.8" stroke="#a855f7" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="216.5" cy="234.8" r="3" fill="white" stroke="#a855f7" stroke-width="2"><title>2023-12 · Digital: 132</title></circle>
+  <text x="216.5" y="242.8" text-anchor="middle" font-size="10" font-weight="600" fill="#a855f7" stroke="white" stroke-width="3" paint-order="stroke">132</text>
+  <line x1="216.5" y1="378.9" x2="216.5" y2="365.9" stroke="#f97316" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="216.5" cy="378.9" r="3" fill="white" stroke="#f97316" stroke-width="2"><title>2023-12 · CW: 1</title></circle>
+  <text x="216.5" y="369.9" text-anchor="middle" font-size="10" font-weight="600" fill="#f97316" stroke="white" stroke-width="3" paint-order="stroke">1</text>
+  <line x1="310.4" y1="210.6" x2="310.4" y2="198.6" stroke="#3b82f6" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="310.4" cy="210.6" r="3" fill="white" stroke="#3b82f6" stroke-width="2"><title>2024-06 · Mixed: 154</title></circle>
+  <text x="310.4" y="202.6" text-anchor="middle" font-size="10" font-weight="600" fill="#3b82f6" stroke="white" stroke-width="3" paint-order="stroke">154</text>
+  <line x1="310.4" y1="211.7" x2="310.4" y2="215.7" stroke="#a855f7" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="310.4" cy="211.7" r="3" fill="white" stroke="#a855f7" stroke-width="2"><title>2024-06 · Digital: 153</title></circle>
+  <text x="310.4" y="219.7" text-anchor="middle" font-size="10" font-weight="600" fill="#a855f7" stroke="white" stroke-width="3" paint-order="stroke">153</text>
+  <line x1="310.4" y1="374.5" x2="310.4" y2="361.5" stroke="#22c55e" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="310.4" cy="374.5" r="3" fill="white" stroke="#22c55e" stroke-width="2"><title>2024-06 · Phone: 5</title></circle>
+  <text x="310.4" y="365.5" text-anchor="middle" font-size="10" font-weight="600" fill="#22c55e" stroke="white" stroke-width="3" paint-order="stroke">5</text>
+  <line x1="404.3" y1="190.8" x2="404.3" y2="178.8" stroke="#3b82f6" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="404.3" cy="190.8" r="3" fill="white" stroke="#3b82f6" stroke-width="2"><title>2024-12 · Mixed: 172</title></circle>
+  <text x="404.3" y="182.8" text-anchor="middle" font-size="10" font-weight="600" fill="#3b82f6" stroke="white" stroke-width="3" paint-order="stroke">172</text>
+  <line x1="404.3" y1="190.8" x2="404.3" y2="194.8" stroke="#a855f7" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="404.3" cy="190.8" r="3" fill="white" stroke="#a855f7" stroke-width="2"><title>2024-12 · Digital: 172</title></circle>
+  <text x="404.3" y="198.8" text-anchor="middle" font-size="10" font-weight="600" fill="#a855f7" stroke="white" stroke-width="3" paint-order="stroke">172</text>
+  <line x1="404.3" y1="340.4" x2="404.3" y2="328.4" stroke="#f97316" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="404.3" cy="340.4" r="3" fill="white" stroke="#f97316" stroke-width="2"><title>2024-12 · CW: 36</title></circle>
+  <text x="404.3" y="332.4" text-anchor="middle" font-size="10" font-weight="600" fill="#f97316" stroke="white" stroke-width="3" paint-order="stroke">36</text>
+  <line x1="404.3" y1="353.6" x2="404.3" y2="357.6" stroke="#22c55e" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="404.3" cy="353.6" r="3" fill="white" stroke="#22c55e" stroke-width="2"><title>2024-12 · Phone: 24</title></circle>
+  <text x="404.3" y="361.6" text-anchor="middle" font-size="10" font-weight="600" fill="#22c55e" stroke="white" stroke-width="3" paint-order="stroke">24</text>
+  <line x1="498.3" y1="167.7" x2="498.3" y2="155.7" stroke="#3b82f6" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="498.3" cy="167.7" r="3" fill="white" stroke="#3b82f6" stroke-width="2"><title>2025-06 · Mixed: 193</title></circle>
+  <text x="498.3" y="159.7" text-anchor="middle" font-size="10" font-weight="600" fill="#3b82f6" stroke="white" stroke-width="3" paint-order="stroke">193</text>
+  <line x1="498.3" y1="167.7" x2="498.3" y2="171.7" stroke="#a855f7" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="498.3" cy="167.7" r="3" fill="white" stroke="#a855f7" stroke-width="2"><title>2025-06 · Digital: 193</title></circle>
+  <text x="498.3" y="175.7" text-anchor="middle" font-size="10" font-weight="600" fill="#a855f7" stroke="white" stroke-width="3" paint-order="stroke">193</text>
+  <line x1="498.3" y1="330.5" x2="498.3" y2="318.5" stroke="#f97316" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="498.3" cy="330.5" r="3" fill="white" stroke="#f97316" stroke-width="2"><title>2025-06 · CW: 45</title></circle>
+  <text x="498.3" y="322.5" text-anchor="middle" font-size="10" font-weight="600" fill="#f97316" stroke="white" stroke-width="3" paint-order="stroke">45</text>
+  <line x1="498.3" y1="348.1" x2="498.3" y2="352.1" stroke="#22c55e" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="498.3" cy="348.1" r="3" fill="white" stroke="#22c55e" stroke-width="2"><title>2025-06 · Phone: 29</title></circle>
+  <text x="498.3" y="356.1" text-anchor="middle" font-size="10" font-weight="600" fill="#22c55e" stroke="white" stroke-width="3" paint-order="stroke">29</text>
+  <line x1="592.2" y1="156.7" x2="592.2" y2="144.7" stroke="#3b82f6" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="592.2" cy="156.7" r="3" fill="white" stroke="#3b82f6" stroke-width="2"><title>2025-12 · Mixed: 203</title></circle>
+  <text x="592.2" y="148.7" text-anchor="middle" font-size="10" font-weight="600" fill="#3b82f6" stroke="white" stroke-width="3" paint-order="stroke">203</text>
+  <line x1="592.2" y1="156.7" x2="592.2" y2="160.7" stroke="#a855f7" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="592.2" cy="156.7" r="3" fill="white" stroke="#a855f7" stroke-width="2"><title>2025-12 · Digital: 203</title></circle>
+  <text x="592.2" y="164.7" text-anchor="middle" font-size="10" font-weight="600" fill="#a855f7" stroke="white" stroke-width="3" paint-order="stroke">203</text>
+  <line x1="592.2" y1="308.5" x2="592.2" y2="296.5" stroke="#f97316" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="592.2" cy="308.5" r="3" fill="white" stroke="#f97316" stroke-width="2"><title>2025-12 · CW: 65</title></circle>
+  <text x="592.2" y="300.5" text-anchor="middle" font-size="10" font-weight="600" fill="#f97316" stroke="white" stroke-width="3" paint-order="stroke">65</text>
+  <line x1="592.2" y1="325.0" x2="592.2" y2="329.0" stroke="#22c55e" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="592.2" cy="325.0" r="3" fill="white" stroke="#22c55e" stroke-width="2"><title>2025-12 · Phone: 50</title></circle>
+  <text x="592.2" y="333.0" text-anchor="middle" font-size="10" font-weight="600" fill="#22c55e" stroke="white" stroke-width="3" paint-order="stroke">50</text>
+  <line x1="686.1" y1="150.1" x2="686.1" y2="138.1" stroke="#3b82f6" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="686.1" cy="150.1" r="3" fill="white" stroke="#3b82f6" stroke-width="2"><title>2026-06 · Mixed: 209</title></circle>
+  <text x="686.1" y="142.1" text-anchor="middle" font-size="10" font-weight="600" fill="#3b82f6" stroke="white" stroke-width="3" paint-order="stroke">209</text>
+  <line x1="686.1" y1="150.1" x2="686.1" y2="154.1" stroke="#a855f7" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="686.1" cy="150.1" r="3" fill="white" stroke="#a855f7" stroke-width="2"><title>2026-06 · Digital: 209</title></circle>
+  <text x="686.1" y="158.1" text-anchor="middle" font-size="10" font-weight="600" fill="#a855f7" stroke="white" stroke-width="3" paint-order="stroke">209</text>
+  <line x1="686.1" y1="300.8" x2="686.1" y2="287.8" stroke="#f97316" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="686.1" cy="300.8" r="3" fill="white" stroke="#f97316" stroke-width="2"><title>2026-06 · CW: 72</title></circle>
+  <text x="686.1" y="291.8" text-anchor="middle" font-size="10" font-weight="600" fill="#f97316" stroke="white" stroke-width="3" paint-order="stroke">72</text>
+  <line x1="686.1" y1="320.6" x2="686.1" y2="307.6" stroke="#22c55e" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="686.1" cy="320.6" r="3" fill="white" stroke="#22c55e" stroke-width="2"><title>2026-06 · Phone: 54</title></circle>
+  <text x="686.1" y="311.6" text-anchor="middle" font-size="10" font-weight="600" fill="#22c55e" stroke="white" stroke-width="3" paint-order="stroke">54</text>
+  <line x1="780.0" y1="144.6" x2="789.0" y2="132.6" stroke="#3b82f6" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="780.0" cy="144.6" r="3" fill="white" stroke="#3b82f6" stroke-width="2"><title>2026-12 · Mixed: 214</title></circle>
+  <text x="789.0" y="136.6" text-anchor="start" font-size="10" font-weight="600" fill="#3b82f6" stroke="white" stroke-width="3" paint-order="stroke">Mixed 214</text>
+  <line x1="780.0" y1="145.7" x2="789.0" y2="149.7" stroke="#a855f7" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="780.0" cy="145.7" r="3" fill="white" stroke="#a855f7" stroke-width="2"><title>2026-12 · Digital: 213</title></circle>
+  <text x="789.0" y="153.7" text-anchor="start" font-size="10" font-weight="600" fill="#a855f7" stroke="white" stroke-width="3" paint-order="stroke">Digital 213</text>
+  <line x1="780.0" y1="282.1" x2="789.0" y2="269.1" stroke="#f97316" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="780.0" cy="282.1" r="3" fill="white" stroke="#f97316" stroke-width="2"><title>2026-12 · CW: 89</title></circle>
+  <text x="789.0" y="273.1" text-anchor="start" font-size="10" font-weight="600" fill="#f97316" stroke="white" stroke-width="3" paint-order="stroke">CW 89</text>
+  <line x1="780.0" y1="309.6" x2="789.0" y2="296.6" stroke="#22c55e" stroke-width="1" stroke-opacity="0.55"/>
+  <circle cx="780.0" cy="309.6" r="3" fill="white" stroke="#22c55e" stroke-width="2"><title>2026-12 · Phone: 64</title></circle>
+  <text x="789.0" y="300.6" text-anchor="start" font-size="10" font-weight="600" fill="#22c55e" stroke="white" stroke-width="3" paint-order="stroke">Phone 64</text>
+  <rect x="62" y="53" width="185" height="88" rx="4" fill="white" fill-opacity="0.9" stroke="#ddd" stroke-width="1"/>
+  <line x1="70" y1="65" x2="90" y2="65" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="80" cy="65" r="3" fill="#3b82f6"/>
+  <text x="96" y="69" font-size="10" fill="#333">Mixed (all modes)</text>
+  <line x1="70" y1="85" x2="90" y2="85" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="80" cy="85" r="3" fill="#22c55e"/>
+  <text x="96" y="89" font-size="10" fill="#333">Phone (SSB/FM)</text>
+  <line x1="70" y1="105" x2="90" y2="105" stroke="#f97316" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="80" cy="105" r="3" fill="#f97316"/>
+  <text x="96" y="109" font-size="10" fill="#333">CW</text>
+  <line x1="70" y1="125" x2="90" y2="125" stroke="#a855f7" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="80" cy="125" r="3" fill="#a855f7"/>
+  <text x="96" y="129" font-size="10" fill="#333">Digital (FT8/RTTY/...)</text>
+</svg>
